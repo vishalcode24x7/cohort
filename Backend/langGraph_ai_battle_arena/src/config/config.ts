@@ -1,5 +1,6 @@
-import { config } from "dotenv";
-config();
+import { config as dotenvConfig } from "dotenv";
+
+dotenvConfig();
 
 type CONFIG = {
     readonly GOOGLE_API_KEY: string;
