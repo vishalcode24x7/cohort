@@ -9,11 +9,11 @@ export const geminiModel = new ChatGoogle({
 })
 
 export const cohereModel = new ChatCohere({
-    model: "cohere-command-a-03-2025",
+    model: "command-a-03-2025",
     apiKey: config.COHERE_API_KEY,
 })
 
 export const openRouterModel = new ChatOpenRouter({
-    model: "gpt-4o-mini",
+    model: "openai/gpt-4o-mini",
     apiKey: config.OPENROUTER_API_KEY,
 })
