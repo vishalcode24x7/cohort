@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arena-bg: #06070d;
+  --color-arena-surface: #0c0f1a;
+  --color-arena-card: #111526;
+  --color-arena-elevated: #171c31;
+  --color-arena-code: #080a12;
+
+  --color-sol1: #818cf8;
+  --color-sol1-vivid: #6366f1;
+  --color-sol1-accent: #a78bfa;
+
+  --color-sol2: #22d3ee;
+  --color-sol2-vivid: #06b6d4;
+  --color-sol2-emerald: #34d399;
+
+  --color-judge: #fbbf24;
+  --color-judge-vivid: #f59e0b;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

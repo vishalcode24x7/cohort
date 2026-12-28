@@ -1,0 +1,35 @@
+export const STORAGE_KEYS = {
+  BATTLES: 'ai_battle_arena_battles_v2',
+  API_URL: 'ai_battle_arena_api_url_v2',
+  MODE: 'ai_battle_arena_mode_v2',
+}
+
+export const DEFAULT_API_URL = 'http://localhost:3000/api/battle'
+
+export const ARENA_MODES = {
+  SAMPLE: 'sample',
+  LIVE: 'live',
+}
+
+export const DESKTOP_VIEWS = {
+  SPLIT: 'split',
+  UNIFIED: 'unified',
+  JUDGE: 'judge',
+}
+
+export const ARENA_ACTIONS = {
+  SET_ACTIVE_BATTLE: 'ARENA/SET_ACTIVE_BATTLE',
+  CREATE_BATTLE: 'ARENA/CREATE_BATTLE',
+  DELETE_BATTLE: 'ARENA/DELETE_BATTLE',
+  ADD_TURN: 'ARENA/ADD_TURN',
+  UPDATE_TURN: 'ARENA/UPDATE_TURN',
+  SET_PROMPT_INPUT: 'ARENA/SET_PROMPT_INPUT',
+  SET_DESKTOP_VIEW: 'ARENA/SET_DESKTOP_VIEW',
+  SET_MOBILE_MENU: 'ARENA/SET_MOBILE_MENU',
+  SET_MODE: 'ARENA/SET_MODE',
+  SET_API_URL: 'ARENA/SET_API_URL',
+  SET_SENDING: 'ARENA/SET_SENDING',
+  SET_TOAST: 'ARENA/SET_TOAST',
+  CLEAR_TOAST: 'ARENA/CLEAR_TOAST',
+  SET_LAST_METRIC: 'ARENA/SET_LAST_METRIC',
+}
