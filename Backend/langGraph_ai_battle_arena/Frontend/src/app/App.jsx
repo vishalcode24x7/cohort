@@ -76,26 +76,24 @@ export default function App() {
                 {activeBattle ? activeBattle.title : 'New Battle'}
               </h1>
               <span
-                className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border shrink-0 ${
-                  isEvaluating
+                className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border shrink-0 ${isEvaluating
                     ? backdropStage === 'judging'
                       ? 'bg-amber-500/15 border-amber-400/35 text-amber-200'
                       : 'bg-indigo-500/15 border-indigo-400/35 text-indigo-200'
                     : activeBattle
                       ? 'bg-emerald-500/15 border-emerald-400/30 text-emerald-300'
                       : 'bg-white/[0.05] border-white/10 text-slate-300'
-                }`}
+                  }`}
               >
                 <span
-                  className={`w-1.5 h-1.5 rounded-full ${
-                    isEvaluating
+                  className={`w-1.5 h-1.5 rounded-full ${isEvaluating
                       ? backdropStage === 'judging'
                         ? 'bg-amber-400 animate-pulse'
                         : 'bg-indigo-400 animate-pulse'
                       : activeBattle
                         ? 'bg-emerald-400'
                         : 'bg-slate-400'
-                  }`}
+                    }`}
                 />
                 {isEvaluating
                   ? backdropStage === 'judging'
@@ -115,9 +113,8 @@ export default function App() {
                     key={tab.id}
                     type="button"
                     onClick={() => actions.setDesktopView(tab.id)}
-                    className={`relative px-3 h-14 flex items-center text-[12.5px] font-medium transition cursor-pointer ${
-                      active ? 'text-white' : 'text-slate-400 hover:text-slate-200'
-                    }`}
+                    className={`relative px-3 h-14 flex items-center text-[12.5px] font-medium transition cursor-pointer ${active ? 'text-white' : 'text-slate-400 hover:text-slate-200'
+                      }`}
                   >
                     <span>{tab.label}</span>
                     {active && (
@@ -163,9 +160,8 @@ export default function App() {
                 className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/[0.05] border border-white/10 text-[11px] font-medium text-slate-200 cursor-pointer"
               >
                 <span
-                  className={`w-1.5 h-1.5 rounded-full ${
-                    state.mode === ARENA_MODES.LIVE ? 'bg-cyan-400' : 'bg-amber-400'
-                  }`}
+                  className={`w-1.5 h-1.5 rounded-full ${state.mode === ARENA_MODES.LIVE ? 'bg-cyan-400' : 'bg-amber-400'
+                    }`}
                 />
                 {state.mode === ARENA_MODES.LIVE ? 'Live' : 'Sample'}
               </button>

@@ -7,7 +7,7 @@ export function createInitialState({ battles, mode, apiUrl }) {
     promptInput: '',
     desktopView: DESKTOP_VIEWS.SPLIT,
     mobileMenuOpen: false,
-    mode: mode === ARENA_MODES.LIVE ? ARENA_MODES.LIVE : ARENA_MODES.SAMPLE,
+    mode: mode === ARENA_MODES.SAMPLE ? ARENA_MODES.SAMPLE : ARENA_MODES.LIVE,
     apiUrl: apiUrl || DEFAULT_API_URL,
     isSending: false,
     toast: null, // { id, type: 'info' | 'success' | 'error', message }

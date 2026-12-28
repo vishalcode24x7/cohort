@@ -3,7 +3,7 @@ import { INITIAL_BATTLES } from '../api/sampleData'
 import { applyActionMiddleware } from '../middleware/pipeline'
 import { createArenaActionMiddlewares } from '../middleware/actionMiddlewares'
 import { arenaReducer, createInitialState } from './arenaReducer'
-import { DEFAULT_API_URL, STORAGE_KEYS } from './arenaTypes'
+import { ARENA_MODES, DEFAULT_API_URL, STORAGE_KEYS } from './arenaTypes'
 
 export const ArenaStateContext = createContext(null)
 export const ArenaDispatchContext = createContext(null)
@@ -11,7 +11,7 @@ export const ArenaDispatchContext = createContext(null)
 function hydrateInitialState() {
   let battles = INITIAL_BATTLES
   let apiUrl = DEFAULT_API_URL
-  let mode = 'sample'
+  let mode = ARENA_MODES.LIVE
 
   try {
     const savedBattles = localStorage.getItem(STORAGE_KEYS.BATTLES)
@@ -22,7 +22,7 @@ function hydrateInitialState() {
       }
     }
     apiUrl = localStorage.getItem(STORAGE_KEYS.API_URL) || DEFAULT_API_URL
-    mode = localStorage.getItem(STORAGE_KEYS.MODE) || 'sample'
+    mode = localStorage.getItem(STORAGE_KEYS.MODE) || ARENA_MODES.LIVE
   } catch {
     // Graceful fallback if localStorage is blocked
   }

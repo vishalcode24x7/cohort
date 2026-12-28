@@ -110,7 +110,7 @@ export function useBattleActions(onAfterAppend) {
               },
             },
           })
-          showToast('error', 'Live backend unreachable. Retry in Sample mode?')
+          showToast('error', 'Battle evaluation failed. Check the error details.')
         }
       } finally {
         if (abortControllerRef.current === controller) {

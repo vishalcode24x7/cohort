@@ -33,7 +33,11 @@ export async function httpPostJson(url, body, { headers = {}, timeoutMs = 30000,
       } catch {
         details = null
       }
-      throw new ApiError(`Server responded with HTTP ${response.status}`, {
+      const message =
+        typeof details?.error === 'string'
+          ? details.error
+          : `Server responded with HTTP ${response.status}`
+      throw new ApiError(message, {
         status: response.status,
         code: 'HTTP_ERROR',
         details,

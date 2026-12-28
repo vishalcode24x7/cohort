@@ -67,7 +67,7 @@ export function createRetryMiddleware({ maxRetries = 1, baseDelayMs = 450 } = {}
         ctx.attempt = attempt
         return await next()
       } catch (error) {
-        const isAbort = error?.name === 'AbortError'
+        const isAbort = error?.name === 'AbortError' || error?.code === 'CANCELLED'
         const isRetryableStatus = error?.status >= 500 || error?.status === 429 || !error?.status
         const canRetry = attempt < maxRetries && !isAbort && isRetryableStatus && ctx.mode === 'live'
 

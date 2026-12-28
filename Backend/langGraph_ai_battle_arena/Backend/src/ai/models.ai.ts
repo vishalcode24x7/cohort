@@ -4,7 +4,7 @@ import { ChatOpenRouter } from "@langchain/openrouter";
 import config from '../config/config.js';
 
 export const geminiModel = new ChatGoogle({
-    model: "gemini-flash-latest",
+    model: "gemini-3.5-flash-lite",
     apiKey: config.GOOGLE_API_KEY,
 })
 
