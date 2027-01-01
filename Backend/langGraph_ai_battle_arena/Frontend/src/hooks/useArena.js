@@ -1,5 +1,5 @@
 import { useContext } from 'react'
-import { ArenaDispatchContext, ArenaStateContext } from '../state/ArenaContext'
+import { ArenaDispatchContext, ArenaStateContext } from '../state/arenaContextObject'
 
 export function useArenaState() {
   const ctx = useContext(ArenaStateContext)

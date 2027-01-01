@@ -1,12 +1,10 @@
-import { createContext, useCallback, useEffect, useMemo, useReducer, useRef } from 'react'
+import { useCallback, useEffect, useMemo, useReducer, useRef } from 'react'
 import { INITIAL_BATTLES } from '../api/sampleData'
 import { applyActionMiddleware } from '../middleware/pipeline'
 import { createArenaActionMiddlewares } from '../middleware/actionMiddlewares'
+import { ArenaDispatchContext, ArenaStateContext } from './arenaContextObject'
 import { arenaReducer, createInitialState } from './arenaReducer'
 import { ARENA_MODES, DEFAULT_API_URL, STORAGE_KEYS } from './arenaTypes'
-
-export const ArenaStateContext = createContext(null)
-export const ArenaDispatchContext = createContext(null)
 
 function hydrateInitialState() {
   let battles = INITIAL_BATTLES
