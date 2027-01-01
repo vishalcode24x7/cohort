@@ -1,9 +1,11 @@
-import React from 'react'
+import './App.css'
+import { RouterProvider } from 'react-router'
+import { router } from './app.routes.jsx'
 
 const App = () => {
   return (
     <div>
-      <h1>Welcome to the App</h1>
+      <RouterProvider router={router} />
     </div>
   )
 }
